@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1754143705492,
+    "title": "AI Workshop Series 2",
+    "description": "Comprehensive workshop on machine learning fundamentals and neural networks",
+    "image": "8d554644598e440da3c17538f58bf04a.png",
+    "link": "https://example.com/register/ai-workshop",
+    "type": "Workshop"
+  },
+  {
+    "id": 1754149231551,
+    "title": "Data Science Bootcamp",
+    "description": "Intensive bootcamp covering data analysis, visualization, and predictive modeling",
+    "image": "67ebea33385646c9bc9530f23903f4fc.png",
+    "link": "https://example.com/register/data-science",
+    "type": "Workshop"
+  }
+]
